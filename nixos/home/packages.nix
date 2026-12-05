@@ -1,0 +1,40 @@
+{
+  config,
+  pkgs,
+  lib,
+  ...
+}:
+{
+  home.packages = with pkgs; [
+    doas
+    librewolf
+    waybar
+    swww
+    fish
+    mpv
+    zapret
+    cava
+    fastfetch
+    grim
+    slurp
+    wl-clipboard
+    helix
+    zellij
+    nushell
+    qbittorrent
+    fuzzel
+    foot
+    yazi
+    nemo
+    gimp
+    wget
+    zip
+    unzip
+    gnutar
+    rustup
+    cargo-edit
+    cargo-watch
+    gcc
+    pkg-config
+  ];
+}
